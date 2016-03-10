@@ -1,0 +1,10 @@
+### Request
+Performing a http request for data, etc..
+
+#### Simple Request
+    Request(url, successFunction);
+#### Sending multiple request
+This will send multiple requests and call the success function   
+when all of the requests have been called and successfuly finish.
+
+    Request([url,url], successFunction);
