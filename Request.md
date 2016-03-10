@@ -7,4 +7,9 @@ Performing a http request for data, etc..
 This will send multiple requests and call the success function   
 when all of the requests have been called and successfuly finish.
 
-    Request([url,url], successFunction);
+    Request({"shows": url1, "networks": url2}, successFunction);
+    
+    function successFunction(response) {
+        this.shows = response["shows"];
+        this.networks = response["networks"];
+    }
